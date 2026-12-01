@@ -31,6 +31,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0219-contains-duplicate-ii) |
+| [0239-sliding-window-maximum](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0239-sliding-window-maximum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0417-pacific-atlantic-water-flow) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -244,6 +245,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0219-contains-duplicate-ii) |
+| [0239-sliding-window-maximum](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0567-permutation-in-string) |
@@ -347,6 +349,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0295-find-median-from-data-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1046-last-stone-weight) |
@@ -644,4 +647,16 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0278-first-bad-version) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
