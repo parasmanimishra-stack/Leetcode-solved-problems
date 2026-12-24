@@ -368,6 +368,7 @@
 | [0067-add-binary](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0067-add-binary) |
 | [0096-unique-binary-search-trees](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -659,4 +660,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0239-sliding-window-maximum) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
