@@ -90,6 +90,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -136,6 +137,7 @@
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
@@ -344,6 +346,7 @@
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3731-find-missing-elements](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -516,6 +519,7 @@
 | [2293-min-max-game](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/2293-min-max-game) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
