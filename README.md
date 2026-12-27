@@ -397,6 +397,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3871-count-commas-in-range-ii](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
@@ -505,6 +506,7 @@
 | [3019-number-of-changing-keys](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3019-number-of-changing-keys) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3894-traffic-signal-color) |
 ## Merge Sort
 |  |
 | ------- |
@@ -520,6 +522,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
