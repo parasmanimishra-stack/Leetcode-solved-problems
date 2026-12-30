@@ -63,6 +63,7 @@
 | [1052-grumpy-bookstore-owner](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1052-grumpy-bookstore-owner) |
 | [1109-corporate-flight-bookings](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1109-corporate-flight-bookings) |
 | [1207-unique-number-of-occurrences](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1207-unique-number-of-occurrences) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1550-three-consecutive-odds](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1550-three-consecutive-odds) |
@@ -198,6 +199,7 @@
 | [0733-flood-fill](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0994-rotting-oranges) |
 | [1302-deepest-leaves-sum](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1302-deepest-leaves-sum) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -357,6 +359,7 @@
 | [0295-find-median-from-data-stream](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0295-find-median-from-data-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1046-last-stone-weight) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Quickselect
@@ -563,6 +566,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0417-pacific-atlantic-water-flow) |
 | [0733-flood-fill](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0994-rotting-oranges) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [2965-find-missing-and-repeated-values](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Game Theory
 |  |
@@ -626,6 +630,7 @@
 | [0133-clone-graph](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0210-course-schedule-ii) |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -674,4 +679,16 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0319-bulb-switcher) |
+## Shortest Path
+|  |
+| ------- |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
+## 0-1 BFS
+|  |
+| ------- |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 <!---LeetCode Topics End-->
