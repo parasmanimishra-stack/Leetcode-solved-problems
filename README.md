@@ -635,6 +635,7 @@
 | [0210-course-schedule-ii](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/0785-is-graph-bipartite) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
+| [1791-find-center-of-star-graph](https://github.com/parasmanimishra-stack/Leetcode-solved-problems/tree/master/1791-find-center-of-star-graph) |
 ## Bracket Sequences
 |  |
 | ------- |
